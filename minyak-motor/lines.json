@@ -1,0 +1,15 @@
+[
+{"id":"a1","who":"budak","cap":"Aduh! Motor aku batuk macam tok ketua!","say":"Aduh! Motor aku batuk, macam tok ketua!"},
+{"id":"a2","who":"motor","cap":"Uhuk! Kau bagi aku minum minyak apa ni?!","say":"Uhuk! Kau bagi aku minum minyak apa ni?"},
+{"id":"a3","who":"budak","cap":"Minyak kereta. Minyak tetap minyak, kan?","say":"Minyak kereta. Minyak tetap minyak, kan?"},
+{"id":"a4","who":"ayam","cap":"Salah, bok!","say":"Salah, bok!"},
+{"id":"a5","who":"motor","cap":"Klac aku klac basah! Minyak kereta boleh buat klac selip. Enjin menjerit, motor tak jalan!","say":"Klac aku klac basah! Minyak kereta boleh buat klac selip. Enjin menjerit, motor tak jalan!"},
+{"id":"a6","who":"budak","cap":"Habis tu, nak minyak apa?","say":"Habis tu, nak minyak apa?"},
+{"id":"b1","who":"motor","cap":"Satu! Kapcai cari kod JASO MA atau MA2. Skuter automatik, biasanya MB.","say":"Satu! Kapcai, cari kod jaso em ei, atau em ei dua. Skuter automatik, biasanya em bi."},
+{"id":"b2","who":"motor","cap":"Dua! Ikut kelikatan dalam manual. Bukan ikut cakap ayam!","say":"Dua! Ikut kelikatan dalam manual. Bukan ikut cakap ayam!"},
+{"id":"b2x","who":"ayam","cap":"Bok?!","say":"Bok?"},
+{"id":"b3","who":"motor","cap":"Tiga! Ikut sukatan. Kurang, enjin haus. Lebih, boleh bocor. Ini enjin, bukan nasi kandar. Jangan banjir!","say":"Tiga! Ikut sukatan. Kurang, enjin haus. Lebih, boleh bocor. Ini enjin, bukan nasi kandar. Jangan banjir!"},
+{"id":"b4","who":"motor","cap":"Empat! Tukar ikut jadual. Jangan tunggu pekat macam kopi O!","say":"Empat! Tukar ikut jadual. Jangan tunggu pekat, macam kopi o!"},
+{"id":"c1","who":"budak","cap":"Baik, bos! Lepas ni kau minum dulu, baru aku sarapan.","say":"Baik, bos! Lepas ni kau minum dulu, baru aku sarapan."},
+{"id":"c2","who":"budak","cap":"Simpan video ni, sebelum motor kau pula yang batuk!","say":"Simpan video ni, sebelum motor kau pula yang batuk!"}
+]
