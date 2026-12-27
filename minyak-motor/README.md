@@ -17,3 +17,9 @@ bash render.sh          # -> out.mp4
 ```
 
 Tukar dialog dalam `lines.json` (`cap` = kapsyen, `say` = sebutan). Kamera dan gerak badan ikut masa dialog secara automatik.
+
+## Suara rujukan (pilihan)
+
+`klon-suara.py` guna Chatterbox Multilingual (`ms`) untuk meniru suara rujukan, dan `assemble.py` menggabungkan klip ke `vo/`.
+Hanya guna suara orang yang memberi izin. Rakaman rujukan, klip tiruan dan video berkaitan sengaja tidak disimpan di repo awam ini.
+Suara motor berasaskan model Suarify `kecil-tts` Firdaus (CC BY 4.0).

@@ -1,7 +1,7 @@
 import json,wave,numpy as np
 from scipy.signal import butter,sosfilt
 SR=44100;P=json.load(open('plan.json'));D=P['dur'];N=int(D*SR)+SR//2;L={l['id']:l for l in P['lines']};rg=np.random.default_rng(4)
-F=lambda i,k:L[i]['s']+(L[i]['e']-L[i]['s'])*k
+F=lambda i,k:L[i]['s']+(L[i]['e']-L[i]['s'])*np.interp(k,*zip(*L[i]['warp']))
 vo=np.zeros(N);fx=np.zeros(N);mu=np.zeros(N)
 def add(b,x,t,g=1):
     i=int(t*SR)
