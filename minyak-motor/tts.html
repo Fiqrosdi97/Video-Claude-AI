@@ -1,0 +1,4 @@
+<script type=module>
+import * as K from './kapas/dist/index.js';window.K=K;
+try{const t=await K.KapasTTS.load({assetBase:location.origin+'/kapas/dist/',voiceBase:location.origin+'/kapas/voice/'});window.say=async(x,o)=>{const r=await t.synthesize(x,{...o,voiceFilesBase:location.origin+'/kapas/voice/'});let s='';const b=new Uint8Array(new Int16Array(Array.from(r.samples,v=>Math.max(-1,Math.min(1,v))*32767)).buffer);for(let i=0;i<b.length;i+=8192)s+=String.fromCharCode(...b.subarray(i,i+8192));return {sr:r.sampleRate,b:btoa(s)}};window.ready=1}catch(e){console.log('ERR',e.stack)}
+</script>

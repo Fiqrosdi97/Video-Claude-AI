@@ -1,0 +1,10 @@
+node_modules/
+kapas/
+st/
+main.js
+mix.wav
+seg*.mp4
+c.txt
+*.woff2
+package*.json
+out.mp4
